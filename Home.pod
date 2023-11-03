@@ -1,0 +1,61 @@
+!<DOCTYPE html>
+<html>
+   <head>
+      <title></title>
+  </head>
+</html>
+<body>
+<h1>SHAHILA SHIFANI </h1>
+  
+<h2>OBJECTIVE</h2>
+  <p>A believer in excellence, I am eager to learn new skills, to be efficient and productive for the company’s growth, and to broaden my professional skill set. I’m looking forward to working as a software engineer in a multinational corporation and meeting worldwide clientele.</p>
+  <br>
+<h2>PROFESSIONAL EXPERIENCE
+</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Nations Trust Bank </th>
+      <th>Banking Assistant</th>
+    </tr>
+  </thead>
+</table>
+
+<h2>COMPUTER SKILLS</h2>
+<h2>PERSONAL STRENGTHS
+</h2>
+<ul>
+  <li></li>
+  <li></li>
+  <li></li>
+  <li></li>
+  <li></li>
+  <li></li>
+</ul>
+
+<h2>EDUCATION</h2>
+<ul>
+  <li>SLIIT Campus — Following [BSc (Hons) in IT Specializing in Software Engineering]</li>
+  <li>SLIIT Campus — Completed Bridging Program for Computer Disciplines</li>
+  <li>University of Moratuwa — [Trainee- Full Stack Developer] </li>
+  <li>Esoft Metro Campus — [Diploma in Information Technology] </li>
+  <li>Esoft Metro Campus — [Diploma in English Language] </li>
+  <li>Muslim Girl’s College [GCE Advanced Level in Commerce Stream]</li>
+</ul>
+
+<h2>LANGUAGES</h2>
+<table>
+  <thead>
+    <tr>
+      <th><strong>English</strong> | Fluent</th>
+      <th><strong>Sinhala</strong> | Fluent</th>
+      <th><strong>Tamil</strong>   | Fluent</th>
+      <th><strong>Malay </strong>  | native</th>
+    </tr>
+  </thead>
+</table>
+
+<p>“I do hereby certify that all the above information provided by me is completely true and accurate
+to the best of my knowledge"</p>
+
+</body>
